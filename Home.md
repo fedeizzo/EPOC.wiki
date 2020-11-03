@@ -9,10 +9,10 @@ _“Vogliamo sviluppare un servizio online per la gestione dell'alimentazione pe
 ### Il Team
 
 Siamo il gruppo 14
-    Federico Izzo, federico.izzo@studenti.unitn.it, GitHub: fedeizzo
-    Francesco Bozzo, francesco.bozzo@studenti.unitn.it, GitHub: FrancescoBozzo
-    Giacomo Zanolli, giacomo.zanolli@studenti.unitn.it, GitHub: civts
-    Samuele Conti, samuele.conti@studenti.unitn.it, GitHub: Samaretas
+*     Federico Izzo, federico.izzo@studenti.unitn.it, GitHub: fedeizzo
+*     Francesco Bozzo, francesco.bozzo@studenti.unitn.it, GitHub: FrancescoBozzo
+*     Giacomo Zanolli, giacomo.zanolli@studenti.unitn.it, GitHub: civts
+*     Samuele Conti, samuele.conti@studenti.unitn.it, GitHub: Samaretas
 
 ### Il Product backlog dell'idea
 
