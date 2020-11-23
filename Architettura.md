@@ -1,0 +1,28 @@
+# Archittettura
+
+Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte fondamentale è sicuramente il framework [FoalTS](https://foalts.org/), infatti, tramite esso, siamo riusciti a fornire al progetto una gerarchia ben definita. Dal punto di vista del sistema delle directory ci troviamo ad avere una netta separazione tra modello dell'oggetto da rappresentare, serivizo che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP.
+
+- **config**  
+  Contiene un file json per ciascuna configurazione dell'app (produzione, test etc). Questo file specifica alcune impostazioni per FoalTS come la porta esposta dal server e l'indirizzo al quale esso può trovare il database.
+- **frontend**  
+  Contiene il codice typescript che rappresenta il sorgente per il javascript usato dal frontend dell'applicazione.
+- **src**
+  Contiene il sorgente per tutta la logica del backend.
+  - **app**
+    La cartella principale dell'applicazione che esegue a lato server. È divisa in varie sottocartelle, ciascuna contenente dei files con un focus ben preciso (in accordo con la filosofia di FoalTS).
+    - **controllers**
+      Qui specifichiamo i controllers. Un controller gestisce uno o più endpoints, valida le richieste in entrata, esegue le opportune azioni -invocando il controller appropriato (o i controllers)- e risponde al client in accordo con l'effetto che le azioni hanno avuto sullo stato del server.
+      Un controller non include al suo interno la logica per eseguire l'azione, ma demanda tale compito ai rispettivi servizi.
+    - **hooks**
+    - **models**
+      Qui definiamo quale sarà la rappresentazione interna al nostro servizio dei dati con i quali andremo a lavorare.
+      Questa cartella rappresenta il nucleo del progetto e le altre tre dipendono dai modelli contenuti in essa.
+    - **services**
+      Questa cartella contiene i servizi. Un servizio contiene al suo interno la logica necessaria per eseguire un'azione sul server (creare un utente, leggere un utente dal database, creare un piano etc.)
+  - **e2e**
+    Contiene il codice usato per i test end-to-end (di integrazione)
+  - **scripts**
+    Contiene degli script per facilitare lo sviluppo e il testing
+
+I vantaggi di questa struttura:
+Le cartelle sono organizzate in modo tale da favorire il principio di singola responsabilità. Questo risulta sicuramente di aiuto nel mantenere elevato il livello della qualità del codice e va anche a vantaggio della sua mantenibilità.
