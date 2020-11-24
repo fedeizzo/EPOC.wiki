@@ -59,10 +59,11 @@ Il principale goal dello sprint 1 è quello di fornire un servizio funzionante c
 La scelta di questo goal è stata dettata dalla voglia di poter fornire fin da subito un prodotto utilizzabile.
 
 ### Sprint planning
-TODO: link allo spreadsheet
+TODO: link allo spreadsheet  
 I criteri con cui abbiamo definito le user stories da implementare in questo sprint sono i seguenti:
 * importanza definita nel product backlog;
 * rilevanza al fine di poter consegnare un prodotto potenzialmente usabile.
 
 ### Commenti scrum meeting
-TODO: mettere qualche commento sugli scrum meeting (problemi e soluzioni per esempio). mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
+Il resoconto degli scrum meetings è presente in [questa pagina](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
+TODO: mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
