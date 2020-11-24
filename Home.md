@@ -32,6 +32,9 @@ TODO: add test link
 * revisione da parte di un altro componente del gruppo;
 * superamento con successo degli integration test con le altre componenti del progetto.
 
+### How to demo
+Per testare il progetto in locale si prega di seguire le istruzioni riportate nel README della repo.
+
 ### Struttura wiki
 * [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
 * [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
