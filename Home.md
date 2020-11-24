@@ -33,22 +33,7 @@ Abbiamo deciso di strutturare il progetto utilizzando diverse tecnologie. Una co
 Dal punto di vista dell'organizzazione delle directory abbiamo sancito una netta separazione tra il modello dell'oggetto da rappresentare, il servizio che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP. Per maggiori informazioni rimandiamo alla [pagina wiki](https://github.com/fedeizzo/EPOC/wiki/Architettura) apposita.
 
 ### Branching
-La nomenclatura dei branch è fondamentale per mantenere ordine durante lo sviluppo. Abbiamo optato per la seguente gerarchia:
-* il branch `master` è il production;
-* il branch `staging` è il develop;
-
-Durante lo sviluppo del progetto abbiamo lavorato su vari branch derivati da staging, in particolare:
-* branch `api`, per la stesura della documentazione dell'api;
-* branch `feature-user`, che racchiude lo sviluppo delle varie user stories relative alle gestione degli utenti;
-* branch `feature-recipe`, che racchiude il processo di creazione e visualizzazione dei pi;
-* branch `feature-plan`, che racchiude il processo di creazione e visualizzazione dei piani alimentari;
-* vari branch `fix-*`, per risolvere bug introdotti (nota: non abbiamo creato dei branch nel caso il problema fosse stato risolvibile solo con un commit di piccole dimensioni).
-
-Principalmente abbiamo utilizzato il branch `staging` come singolo punto di incontro per i test di integrazione prima di passare il tutto al branch di production. In aggiunta, nessun commit è stato direttamente eseguito sul branch `master`: l'unica possibilità di modificare il branch di production è attraverso dei merge.
-
-<p align="center">
-  <img width="750" src="https://i.imgur.com/Piwgs0o.png">
-</p>
+[pagina branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
 
 ### Definizione di done
 * il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
