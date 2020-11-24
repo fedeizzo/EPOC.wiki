@@ -1,5 +1,9 @@
 # Continuous integration/Continuous deployment
 
+<p align="center">
+  <img width="750" src="https://i.imgur.com/2BXNUG8.png">
+</p>
+
 ## CI
 Il continuous integration è stato realizzato tramite [TravisCI](https://travis-ci.org/). La configurazione è contenuta all'interno della repo nel file [.travis.yml](https://github.com/fedeizzo/EPOC/blob/master/.travis.yml).
 
