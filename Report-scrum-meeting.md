@@ -1,6 +1,6 @@
 # Riassunto schematico Scrum meeting
 
-In questa pagina sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum Meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo trovato e di come li abbiamo affrontati.
+In questa pagina sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum Meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo incontrato e di come li abbiamo affrontati.
 
 ## Scrum Meeting 9/11
 
