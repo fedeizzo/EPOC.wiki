@@ -9,7 +9,7 @@ Il continuous integration è stato realizzato tramite [TravisCI](https://travis-
 
 Il sistema si basa su un file docker-compose che genera un container usato come database per il test. Successivamente viene fatto partire il server node all'interno della macchina virtuale di travis. L'applicativo viene eseguito in modalità di testing, per questo motivo viene letto il file di configurazione per il testing.
 
-L'applicativo si connetterà al datbase dentro il container ed eseguirà i relativi test. Nel caso in cui i test vadano a buon fine il CI finisce con esito positivo.
+L'applicativo si connetterà al database dentro il container ed eseguirà i relativi test. Nel caso in cui i test vadano a buon fine il CI finisce con esito positivo.
 
 Abbiamo deciso di far partire i test di CI solamente in caso di commit nei branch master o staging, questa scelta è stata dettata dalla possibilità che negli altri branch non siano presenti i test (o comunque che lo siano ma non ancora completi).
 
