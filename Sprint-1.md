@@ -11,4 +11,7 @@ I criteri con cui abbiamo definito le user stories da implementare in questo spr
 * rilevanza al fine di poter consegnare un prodotto potenzialmente usabile.
 
 ### Report Scrum meeting
-Rimandiamo alla [pagina interna](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting) dove sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo affrontato.
+Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting) dove sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo affrontato.
+
+### Sprint 1 retrospective
+Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective) dove si può trovare un'accurata analisi retrospettiva del lavoro svolto durante il primo sprint.
