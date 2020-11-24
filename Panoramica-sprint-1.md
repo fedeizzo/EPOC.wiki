@@ -3,6 +3,21 @@
 ### Goal
 Il principale goal dello sprint 1 è quello di fornire un servizio funzionante con le funzioni core del nostro servizio. Le suddette funzioni riguardano principalmente la gestione dell'utente e la creazione dei piani da parte di un utente.
 La scelta di questo goal è stata determinata dal desiderio di fornire fin da subito un prodotto utilizzabile.
+<p align="center">
+  <img width="750" src="https://i.imgur.com/wsvYyvp.png">
+</p>
+
+| Epica | Descrizione             |
+|-------|-------------------------|
+|EP1    | Generazione piano       |
+|EP2    | Ricerca                 |
+|EP3    | Gestione utente         |
+|EP4    | Preferenze              |
+|EP5    | Blacklist               |
+|EP6    | Info aggiuntive ricetta |
+|EP7    | Commento ricetta        |
+
+La scelta delle epiche da cui partire è stata presa tramite l'ausilio dell'ordinamento topologico applicato sul grafo delle dipendenze di quest'utlime. Questo ci ha permesso di prendere decisioni ottimali sulla scelta delle epice/user-stories garantendoci quindi un ambiente privo di problematiche relative a conflitti tra task di user-stories.
 
 ### Sprint planning
 
