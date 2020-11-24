@@ -1,6 +1,6 @@
 # Archittettura
 
-Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte fondamentale è sicuramente il framework [FoalTS](https://foalts.org/), infatti, tramite esso, siamo riusciti a fornire al progetto una gerarchia ben definita. Dal punto di vista del sistema delle directory ci troviamo ad avere una netta separazione tra modello dell'oggetto da rappresentare, serivizo che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP.
+Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte fondamentale è sicuramente il framework [FoalTS](https://foalts.org/), attraverso cui siamo stati in grado di definire una gerarchia ben delineata all'interno del nostro progetto. Dal punto di vista dell'organizzazione delle directory abbiamo sancito una netta separazione tra il modello dell'oggetto da rappresentare, il servizio che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP.
 
 - **config**  
   Contiene un file json per ciascuna configurazione dell'app (produzione, test etc). Questo file specifica alcune impostazioni per FoalTS come la porta esposta dal server e l'indirizzo al quale esso può trovare il database.
@@ -24,5 +24,4 @@ Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte 
   - **scripts**
     Contiene degli script per facilitare lo sviluppo e il testing
 
-I vantaggi di questa struttura:
-Le cartelle sono organizzate in modo tale da favorire il principio di singola responsabilità. Questo risulta sicuramente di aiuto nel mantenere elevato il livello della qualità del codice e va anche a vantaggio della sua mantenibilità.
+Un vantaggio di questa struttura è il fatto che le cartelle sono organizzate in modo tale da favorire il principio di singola responsabilità. Questo risulta sicuramente di aiuto nel mantenere elevato il livello della qualità del codice e va anche a vantaggio della sua manutenibilità.
