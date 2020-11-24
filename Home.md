@@ -1,4 +1,5 @@
 # Benvenuti nella wiki di EPOC!
+Il vostro fedelissimo **E**ating **P**lanner for **O**rganized **C**reatures!
 
 Questa è la repository del corso di Ingegneria del Software 2.
 
@@ -40,5 +41,5 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
 * [report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
-* [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
+* [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
 * [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
