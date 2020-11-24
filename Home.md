@@ -37,4 +37,5 @@ TODO: add test link
 * [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
 * [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
+* [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
