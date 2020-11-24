@@ -22,8 +22,7 @@ Siamo il gruppo 14
 * [Backlog Sprint 1 GitHub Project](https://github.com/fedeizzo/EPOC/projects/1) 
 * [Heroku](https://epoc-planner.herokuapp.com/)
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
-
-TODO: add apiary link
+* [Documentazione Apiary](https://epoc1.docs.apiary.io/)
 
 TODO: add test link
 
