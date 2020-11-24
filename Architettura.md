@@ -2,7 +2,6 @@
 
 Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte fondamentale è sicuramente il framework [FoalTS](https://foalts.org/), attraverso cui siamo stati in grado di definire una gerarchia ben delineata all'interno del nostro progetto. Dal punto di vista dell'organizzazione delle directory abbiamo sancito una netta separazione tra il modello dell'oggetto da rappresentare, il servizio che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP.
 
-
 <p align="center">
   <img src="https://i.imgur.com/INOVR8O.png">
 </p>
@@ -11,6 +10,8 @@ Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte 
   Contiene un file json per ciascuna configurazione dell'app (produzione, test etc). Questo file specifica alcune impostazioni per FoalTS come la porta esposta dal server e l'indirizzo al quale esso può trovare il database.
 - **frontend**  
   Contiene il codice typescript che rappresenta il sorgente per il javascript usato dal frontend dell'applicazione.
+- **public**
+  Contiene l'html e il javascript per il frontend. Il javascript è il riultato della transpilazione del typescript contenuto in /frontend
 - **src**
   Contiene il sorgente per tutta la logica del backend.
   - **app**
