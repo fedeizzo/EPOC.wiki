@@ -23,8 +23,7 @@ Siamo il gruppo 14
 * [Heroku](https://epoc-planner.herokuapp.com/)
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
 * [Documentazione Apiary](https://epoc1.docs.apiary.io/)
-
-TODO: add test link
+* [tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
 
 ### Definizione di done
 * il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
@@ -41,4 +40,3 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
-* [tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
