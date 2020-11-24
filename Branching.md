@@ -1,12 +1,12 @@
 ### Branching
 La nomenclatura dei branch è fondamentale per mantenere ordine durante lo sviluppo. Abbiamo optato per la seguente gerarchia:
-* il branch `master` è il production;
-* il branch `staging` è il develop;
+* il branch `master` corrisponde al canonico branch _production_;
+* il branch `staging` corrisponde al canonico branch _develop_;
 
 Durante lo sviluppo del progetto abbiamo lavorato su vari branch derivati da staging, in particolare:
 * branch `api`, per la stesura della documentazione dell'api;
 * branch `feature-user`, che racchiude lo sviluppo delle varie user stories relative alle gestione degli utenti;
-* branch `feature-recipe`, che racchiude il processo di creazione e visualizzazione dei pi;
+* branch `feature-recipe`, che racchiude i servizi di ricerca e visualizzazione delle ricette;
 * branch `feature-plan`, che racchiude il processo di creazione e visualizzazione dei piani alimentari;
 * vari branch `fix-*`, per risolvere bug introdotti (nota: non abbiamo creato dei branch nel caso il problema fosse stato risolvibile solo con un commit di piccole dimensioni).
 
