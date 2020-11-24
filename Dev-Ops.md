@@ -7,7 +7,7 @@
 ## CI
 Il continuous integration è stato realizzato tramite [TravisCI](https://travis-ci.org/). La configurazione è contenuta all'interno della repo nel file [.travis.yml](https://github.com/fedeizzo/EPOC/blob/master/.travis.yml).
 
-Il sistema si basa su un file docker-compose che genera un container usato come database per il test. Successivamente viene fatto partire il server node all'interno della macchina virtuale di travis. L'applicativo viene eseguito in modalita' di testing, per questo motivo viene letto il file di configurazione per il testing.
+Il sistema si basa su un file docker-compose che genera un container usato come database per il test. Successivamente viene fatto partire il server node all'interno della macchina virtuale di travis. L'applicativo viene eseguito in modalità di testing, per questo motivo viene letto il file di configurazione per il testing.
 
 L'applicativo si connetterà al datbase dentro il container ed eseguirà i relativi test. Nel caso in cui i test vadano a buon fine il CI finisce con esito positivo.
 
