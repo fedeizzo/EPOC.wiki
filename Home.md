@@ -1,11 +1,11 @@
 # Benvenuti nella wiki di EPOC!
 
-Questa è la repo del corso di Ingegneria del Software 2
+Questa è la repository del corso di Ingegneria del Software 2.
 
 ## Introduzione
 ### L'idea
 
-_“Vogliamo sviluppare un servizio online per la gestione dell'alimentazione personale in cui l'utente può ottenere consigli specifici (creati per lui) e cercare ricette con vari filtri di ricerca possibili tra cui prezzo e ingredienti”_
+_“Vogliamo sviluppare un servizio online per la gestione dell'alimentazione personale in cui l'utente può ottenere consigli specifici (creati per lui) e cercare ricette con vari filtri di ricerca possibili tra cui prezzo e ingredienti.”_
 
 ### Il Team
 
@@ -26,17 +26,25 @@ https://epoc-planner.herokuapp.com/
 TODO: add link
 
 ### Archittettura
-Abbiamo deciso di strutturare il progetto tramite diverse tecnologie. Una parte fondamentale è sicuramente il framework [FoalTS](https://foalts.gitbook.io/docs/), infatti, tramite esso, siamo riusciti a fornire al progetto una gerarchia ben definita. Dal punto di vista del sistema delle directory ci troviamo ad avere una netta separazione tra modello dell'oggetto da rappresentare, serivizo che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP
+Abbiamo deciso di strutturare il progetto utilizzando diverse tecnologie. Una componente fondamentale è sicuramente il framework [FoalTS](https://foalts.gitbook.io/docs/), attraverso cui siamo stati in grado di definire una gerarchia ben delineata all'interno del nostro progetto.
+Dal punto di vista dell'organizzazione delle directory abbiamo sancito una netta separazione tra il modello dell'oggetto da rappresentare, il servizio che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP. Per maggiori informazioni rimandiamo alla [pagina wiki](https://github.com/fedeizzo/EPOC/wiki/Architettura) apposita.
 
 ### Branching
-La nomenclatura dei branch è fondamenale per mantenere ordine durante lo sviluppo. Abbiamo optato per mantenere il production all'interno del branch master. Parallelamente sono stati mantenuti due branch:
+La nomenclatura dei branch è fondamentale per mantenere ordine durante lo sviluppo. Abbiamo optato per la seguente gerarchia:
+* il branch `master` è il production;
+* il branch `staging` è il develop;
 
-* api, per la stesura delle api
-* staging, per unire tutti i feature branch (partiti da staging stesso) e avere quindi un singolo punto di incontro per un test di integrazione prima di passare il tutto al branch production
+Durante lo sviluppo del progetto abbiamo lavorato su vari branch derivati da staging, in particolare:
+* branch `api`, per la stesura della documentazione dell'api;
+* branch `feature-user`, che racchiude lo sviluppo delle varie user stories relative alle gestione degli utenti;
+* branch `feature-recipe`, che racchiude il processo di creazione e visualizzazione dei pi;
+* branch `feature-plan`, che racchiude il processo di creazione e visualizzazione dei piani alimentari;
+* vari branch `fix-*`, per risolvere bug introdotti (nota: non abbiamo creato dei branch nel caso il problema fosse stato risolvibile solo con un commit di piccole dimensioni).
 
-Tutti gli altri branch creati sono stati generati da api o da staging per sviluppare o testare singole funzionalita' relative a specifici task o user stories.
+Principalmente abbiamo utilizzato il branch `staging` come singolo punto di incontro per i test di integrazione prima di passare il tutto al branch di production. In aggiunta, nessun commit è stato direttamente eseguito sul branch `master`: l'unica possibilità di modificare il branch di production è attraverso dei merge.
 
 ### Definizione di done
+TODO
 
 ## Sprint #1
 
@@ -48,4 +56,4 @@ La scelta di questo goal è stata dettata dalla voglia di poter fornire fin da s
 TODO: link allo spreadsheet
 
 ### Commenti scrum meeting
-TODO: mettere qualche commento sugli scrum metting (problemi e soluzioni per esempio). mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
+TODO: mettere qualche commento sugli scrum meeting (problemi e soluzioni per esempio). mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
