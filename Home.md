@@ -41,3 +41,4 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
+* [tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
