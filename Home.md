@@ -27,15 +27,13 @@ TODO: add apiary link
 
 TODO: add test link
 
-### Archittettura
-Abbiamo deciso di strutturare il progetto utilizzando diverse tecnologie. Una componente fondamentale è sicuramente il framework [FoalTS](https://foalts.gitbook.io/docs/), attraverso cui siamo stati in grado di definire una gerarchia ben delineata all'interno del nostro progetto.
-Dal punto di vista dell'organizzazione delle directory abbiamo sancito una netta separazione tra il modello dell'oggetto da rappresentare, il servizio che interagisce con il modello ed infine controller per fornire le API tramite protocollo HTTP. Per maggiori informazioni rimandiamo alla [pagina wiki](https://github.com/fedeizzo/EPOC/wiki/Architettura) apposita.
-
-### Branching
-[pagina branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
-
 ### Definizione di done
 * il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
 * superamento di tutti gli unit test implementati (sia in locale che su Travis);
 * revisione da parte di un altro componente del gruppo;
 * superamento con successo degli integration test con le altre componenti del progetto.
+
+### Struttura wiki
+* [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
+* [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
+* [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
