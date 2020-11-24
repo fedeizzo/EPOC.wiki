@@ -46,6 +46,10 @@ Durante lo sviluppo del progetto abbiamo lavorato su vari branch derivati da sta
 
 Principalmente abbiamo utilizzato il branch `staging` come singolo punto di incontro per i test di integrazione prima di passare il tutto al branch di production. In aggiunta, nessun commit è stato direttamente eseguito sul branch `master`: l'unica possibilità di modificare il branch di production è attraverso dei merge.
 
+<p align="center">
+  <img width="750" src="https://i.imgur.com/Piwgs0o.png">
+</p>
+
 ### Definizione di done
 * il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
 * superamento di tutti gli unit test implementati (sia in locale che su Travis);
