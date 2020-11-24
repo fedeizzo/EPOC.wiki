@@ -20,7 +20,7 @@ Abbiamo deciso di strutturare il progetto con l'impiego di diverse tecnologie. U
       Qui specifichiamo i controllers. Un controller gestisce uno o più endpoints, valida le richieste in entrata, esegue le opportune azioni -invocando il servizio appropriato (o i servizi)- e risponde al client in accordo con l'effetto che le azioni hanno avuto sullo stato del server.
       Un controller non include al suo interno la logica per eseguire l'azione, ma demanda tale compito ai rispettivi servizi.
     - **hooks**
-      Qui definiamo eventuali hooks da applicare prima dell'esecuzione di una funzione di uno specifico controller. Un hook rappresenta una funzione a cui vengono passati gli stessi parametri del controller, l'hook a questo punto ha il compito di decidere, tramite la sua implemetazione, se inoltrare la richiesta al controller oppure ritornare un errore specifico al frontend. Foal permette, tramite le nuove funzionalità di Typescript di applicare gli hook tramite dei semplici decorator
+      Qui definiamo eventuali hooks da applicare prima dell'esecuzione di una funzione di uno specifico controller. Un hook rappresenta una funzione a cui vengono passati gli stessi parametri del controller, l'hook a questo punto ha il compito di decidere, tramite la sua implemetazione, se inoltrare la richiesta al controller oppure ritornare un errore specifico al frontend. Foal permette, tramite le nuove funzionalità di Typescript di applicare gli hook tramite dei semplici decorator.
     - **models**
       Qui definiamo quale sarà la rappresentazione interna al nostro servizio dei dati con i quali andremo a lavorare.
       Questa cartella rappresenta il nucleo del progetto e le altre tre dipendono dai modelli contenuti in essa.
