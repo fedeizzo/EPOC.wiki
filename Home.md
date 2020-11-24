@@ -38,5 +38,6 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 * [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
 * [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
+* [report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
