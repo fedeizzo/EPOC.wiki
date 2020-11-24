@@ -15,15 +15,15 @@ Siamo il gruppo 14
 * Giacomo Zanolli, giacomo.zanolli@studenti.unitn.it, GitHub: [civts](https://github.com/civts)
 * Samuele Conti, samuele.conti@studenti.unitn.it, GitHub: [Samaretas](https://github.com/Samaretas)
 
-### Il Product backlog dell'idea
+### Link
 
-[Product Backlog](https://docs.google.com/document/d/1TCTpizy6CgND0FD3gkKiI9BpSRM39N_k5fbgZ06OJRE/edit?usp=sharing)
-
-### Heroku
-https://epoc-planner.herokuapp.com/
-
-### Apiary
-TODO: add link
+* [GitHub Repo](https://github.com/fedeizzo/EPOC)
+* [Product Backlog](https://docs.google.com/document/d/1TCTpizy6CgND0FD3gkKiI9BpSRM39N_k5fbgZ06OJRE/edit?usp=sharing)
+* [Backlog Sprint 1 GitHub Project](https://github.com/fedeizzo/EPOC/projects/1) 
+* [Heroku](https://epoc-planner.herokuapp.com/)
+TODO: add apiary link
+TODO: add sprint backlog link
+TODO: add test link
 
 ### Archittettura
 Abbiamo deciso di strutturare il progetto utilizzando diverse tecnologie. Una componente fondamentale è sicuramente il framework [FoalTS](https://foalts.gitbook.io/docs/), attraverso cui siamo stati in grado di definire una gerarchia ben delineata all'interno del nostro progetto.
@@ -44,16 +44,25 @@ Durante lo sviluppo del progetto abbiamo lavorato su vari branch derivati da sta
 Principalmente abbiamo utilizzato il branch `staging` come singolo punto di incontro per i test di integrazione prima di passare il tutto al branch di production. In aggiunta, nessun commit è stato direttamente eseguito sul branch `master`: l'unica possibilità di modificare il branch di production è attraverso dei merge.
 
 ### Definizione di done
+* il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
+* superamento di tutti gli unit test implementati (sia in locale che su Travis);
+* revisione da parte di un altro componente del gruppo;
+* superamento con successo degli integration test con le altre componenti del progetto.
+
+### Dev-Ops
 TODO
 
 ## Sprint #1
 
 ### Goal
-Il principale goal dello sprint 1 era quello di fornire un servizio funzionante con le funzioni core del nostro servizio. Le suddette funzioni riguardavano principalmente la gestione dell'utente e la creazione dei piani da parte di un utente.
+Il principale goal dello sprint 1 è quello di fornire un servizio funzionante con le funzioni core del nostro servizio. Le suddette funzioni riguardano principalmente la gestione dell'utente e la creazione dei piani da parte di un utente.
 La scelta di questo goal è stata dettata dalla voglia di poter fornire fin da subito un prodotto utilizzabile.
 
 ### Sprint planning
 TODO: link allo spreadsheet
+I criteri con cui abbiamo definito le user stories da implementare in questo sprint sono i seguenti:
+* importanza definita nel product backlog;
+* rilevanza al fine di poter consegnare un prodotto potenzialmente usabile.
 
 ### Commenti scrum meeting
 TODO: mettere qualche commento sugli scrum meeting (problemi e soluzioni per esempio). mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
