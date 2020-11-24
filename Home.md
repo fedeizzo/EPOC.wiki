@@ -21,8 +21,11 @@ Siamo il gruppo 14
 * [Product Backlog](https://docs.google.com/document/d/1TCTpizy6CgND0FD3gkKiI9BpSRM39N_k5fbgZ06OJRE/edit?usp=sharing)
 * [Backlog Sprint 1 GitHub Project](https://github.com/fedeizzo/EPOC/projects/1) 
 * [Heroku](https://epoc-planner.herokuapp.com/)
+
 TODO: add apiary link
+
 TODO: add sprint backlog link
+
 TODO: add test link
 
 ### Archittettura
@@ -50,6 +53,7 @@ Principalmente abbiamo utilizzato il branch `staging` come singolo punto di inco
 * superamento con successo degli integration test con le altre componenti del progetto.
 
 ### Dev-Ops
+
 TODO
 
 ## Sprint #1
@@ -59,11 +63,11 @@ Il principale goal dello sprint 1 è quello di fornire un servizio funzionante c
 La scelta di questo goal è stata dettata dalla voglia di poter fornire fin da subito un prodotto utilizzabile.
 
 ### Sprint planning
-TODO: link allo spreadsheet  
+TODO: link allo spreadsheet
+
 I criteri con cui abbiamo definito le user stories da implementare in questo sprint sono i seguenti:
 * importanza definita nel product backlog;
 * rilevanza al fine di poter consegnare un prodotto potenzialmente usabile.
 
-### Commenti scrum meeting
-Il resoconto degli scrum meetings è presente in [questa pagina](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
-TODO: mettere burndown chart, mettere link al foglio dei test oppure mettere la tabella qua
+### Report Scrum Meeting
+Rimandiamo alla [pagina interna](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting) alla wiki dove sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum Meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo affrontato.
