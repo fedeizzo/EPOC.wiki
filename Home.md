@@ -41,3 +41,4 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 * [report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
+* [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
