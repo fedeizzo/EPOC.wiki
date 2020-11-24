@@ -11,7 +11,7 @@ Il sistema si basa su un file docker-compose che genera un container usato come 
 
 L'applicativo si connetterà al database dentro il container ed eseguirà i relativi test. Nel caso in cui i test vadano a buon fine il CI finisce con esito positivo.
 
-Abbiamo deciso di far partire i test di CI solamente in caso di commit nei branch master o staging, questa scelta è stata dettata dalla possibilità che negli altri branch non siano presenti i test (o comunque che lo siano ma non ancora completi).
+Abbiamo deciso di far partire i test di CI solamente in caso di commit nei branch master o staging, questa scelta è dovuta alla possibilità che negli altri branch non siano presenti i test (o comunque che lo siano ma non ancora completi).
 
 ## CD
 Il continous deployment è stato realizzato tramite [TravisCI](https://travis-ci.org/). La configurazione è contenuta all'interno della repo nel file [.travis.yml](https://github.com/fedeizzo/EPOC/blob/master/.travis.yml).
