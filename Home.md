@@ -35,11 +35,13 @@ Siamo il gruppo 14
 ### How to demo
 Per testare il progetto in locale si prega di seguire le istruzioni riportate nel README della repo.
 
+Le istruzioni nel README permettono di creare tutta l'infrastruttura del progetto  funzionante ma non popolano in nessun modo il database.
+
 ### Struttura wiki
 * [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
 * [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
 * [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
 * [report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
-* [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Sprint-1)
+* [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-1)
 * [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
