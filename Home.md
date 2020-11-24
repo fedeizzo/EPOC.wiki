@@ -26,7 +26,7 @@ Siamo il gruppo 14
 * [Tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
 
 ### Definizione di done
-* il servizio sviluppato racchiude tutte le funzionalità richieste dalla descrizione del task;
+* la componente sviluppata racchiude tutte le funzionalità richieste dalla descrizione del task;
 * superamento di tutti gli unit test implementati (sia in locale che su Travis);
 * revisione da parte di un altro componente del gruppo;
 * superamento con successo degli integration test con le altre componenti del progetto.
