@@ -2,7 +2,8 @@
 
 In questa pagina sono presentati i punti salienti che sono stati discussi in alcuni degli Scrum Meeting; questo elenco serve per dare un’idea schematica di quali problemi abbiamo incontrato e di come li abbiamo affrontati.
 
-## Scrum Meeting 9/11
+## Sprint #1
+### Scrum Meeting 9/11
 
 Francesco
 
@@ -20,7 +21,7 @@ Samuele
 - App.controller  
   Probabilmente da aggiungere i subcontroller
 
-## Scrum Meeting 11/11
+### Scrum Meeting 11/11
 
 Giacomo
 
@@ -37,7 +38,7 @@ Federico
   Discussione di vantaggi e svantaggi.
   Manteniamo la nostra `Response` per i services per essere più pratici.
 
-## Scrum Meeting 13/11
+### Scrum Meeting 13/11
 
 Francesco
 
@@ -54,7 +55,7 @@ Federico
 
 - Per invalidare il JWT gli diamo un tempo di validità breve? Utilizziamo una blacklist server-side?
 
-## Scrum Meeting 16/11
+### Scrum Meeting 16/11
 
 Federico:
 
@@ -76,7 +77,7 @@ Samuele:
 - Come implementiamo l'endpoint di ricerca? con i flag ed un percorso solo o con più percorsi?
   più percorsi
 
-## Scrum Meeting 19/11
+### Scrum Meeting 19/11
 
 Francesco:
 
@@ -86,7 +87,7 @@ Federico:
 
 - DeleteUser: si passa attraverso il login? No ma si richiede comunque la password
 
-## Scrum Meeting 23/11
+### Scrum Meeting 23/11
 
 Discussione generale:
 
