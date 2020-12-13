@@ -22,7 +22,8 @@ Siamo il gruppo 14
 * [Product Backlog](https://docs.google.com/document/d/1TCTpizy6CgND0FD3gkKiI9BpSRM39N_k5fbgZ06OJRE/edit?usp=sharing)
 * [Backlog Sprint 1 GitHub Project](https://github.com/fedeizzo/EPOC/projects/1) 
 * [Heroku](https://epoc-planner.herokuapp.com/)
-* [Sprint Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
+* [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
+* [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/1oL94zHXyL02ncLzP9ehLqRteg2uCvthbsyRoXMvty8Q/edit?usp=sharing)
 * [Documentazione Apiary](https://epoc1.docs.apiary.io/)
 * [Tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
 
