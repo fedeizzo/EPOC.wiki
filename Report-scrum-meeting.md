@@ -99,3 +99,73 @@ Discussione generale:
 - Wiki
 - Sistemare logout visibile solo quando JWT settato
 - Aggiornare readme
+
+## Sprint 2
+### Scrum Meeting 30/11
+
+- Abbiamo discusso su come inetegrare un nuovo framework grafico alternativo a quello scelto durante lo sprint #1. Questa scelta é stata motivata dalla necessità di uniformare il livello grafico agli standard moderni
+- Discussione assegnamento task
+
+### Scrum Meeting 02/12
+- Assegnamento dei task per la giornata
+
+Federico:
+
+- Come gestire il caso in cui vi siano troppe poche ricette per soddisfare le preferenze?
+
+Francesco:
+
+- Come procedo senza UI per le preferenze dentro la generazione piano?
+
+### Scrum Meeting 03/12
+
+- Riepilogo task giornata precedente
+- Eventuale assegnamento task per la giornata
+
+### Scrum Meeting 04/12
+
+- Riepilogo task giornata precedente
+- Eventuale assegnamento task per la giornata
+
+### Scrum Meeting 08/12
+
+Francesco:
+
+- Bisogna tradurre le labels in Italiano
+- Serve un interfacica per *Generate Plan*
+- Merge impellente su staging per includere tutte le modifiche grafiche
+
+Federico:
+
+- Creazione versione 2 delle API nel documento apiary e nei controller
+- Revisionare se i metodi HTTP utilizzati rispettano la filosofia CRUD come impostato durante la fase iniziale di sprint planning (creazione di un documento excel per la gestione della problematica)
+
+Giacomo:
+
+- Dobbiamo dividere le ultime user stories sulla UI
+
+Samuele:
+
+- Chiedere feedback
+- Controllare i questionari su moodle
+
+### Scrum Meeting 09/12
+
+- Riepilogo task giornata precedente
+- Eventuale assegnamento task per la giornata
+- Avanzamento lavori
+
+### Scrum Meeting 11/12
+Sprint terminato, necessarie alcune modifiche elencate durante il meeting:
+
+- sistemare grafica piani preferiti (uniformandola allo stile del resto del sito)
+- mettere navbar su favorites plans
+- mettere navbar su preferences
+- mettere navbar su generate
+- centrare il generatore e togliere la scrollbar dal centro
+- allungare la pagina visualizza ricetta
+- aggiungere valori nutrizionali nella UI
+- correggere unita' di misura non presenti
+- correggere la generazione piano con preferenze
+- correggere i test
+- revisione ulteriore versioning API e filosofia CRUD
