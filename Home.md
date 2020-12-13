@@ -45,3 +45,5 @@ Le istruzioni nel README permettono di creare tutta l'infrastruttura del progett
 * [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
 * [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-1)
 * [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
+* [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-2)
+* [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-2-retrospective)
