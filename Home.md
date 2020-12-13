@@ -21,6 +21,7 @@ Siamo il gruppo 14
 * [GitHub Repo](https://github.com/fedeizzo/EPOC)
 * [Product Backlog](https://docs.google.com/document/d/1TCTpizy6CgND0FD3gkKiI9BpSRM39N_k5fbgZ06OJRE/edit?usp=sharing)
 * [Backlog Sprint 1 GitHub Project](https://github.com/fedeizzo/EPOC/projects/1) 
+* [Backlog Sprint 2 GitHub Project](https://github.com/fedeizzo/EPOC/projects/2) 
 * [Heroku](https://epoc-planner.herokuapp.com/)
 * [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
 * [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/1oL94zHXyL02ncLzP9ehLqRteg2uCvthbsyRoXMvty8Q/edit?usp=sharing)
