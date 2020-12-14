@@ -12,6 +12,10 @@ Un fattore che il gruppo in generale ha apprezzato molto in questo sprint, che n
 
 Un’altro aspetto da segnalare nello sviluppo di questo sprint è il fatto che siamo riusciti ad ottenere una stima molto più accurata del carico di lavoro necessario per il completamento dei task e delle user stories, il che è risultato poi in una stima della velocity più accurata.
 
+<p align="center">
+  <img width="750" src="https://i.imgur.com/Bu5Id05.png">
+</p>
+
 In seguito ad una revisione delle regole CRUD abbiamo deciso di effettuare un refactoring dei metodi HTTP degli endpoint. Cercando di capire come poterli correggere in maniera tale che rispettassero le convenzioni dettate da CRUD. Nonostante ciò, non molti metodi sono stati cambiati; questo è principalmente dovuto al limite secondo il quale, con l’utilizzo di PUT e DELETE, si sia vincolati alla decisione lato client dell’URI che rappresenterà la risorsa finale. Ci siamo quindi trovati a preferire degli URI “user friendly” semplici da leggere (mantenendo l’uso della POST) piuttosto che complicarli per poter utilizzare PUT e/o DELETE.
 
 Durante la revisione dell’API abbiamo deciso di assegnare il metodo DELETE ad alcuni endpoint nonostante questo non fosse completamente aderente alla filosofia REST.
