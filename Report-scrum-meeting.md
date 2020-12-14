@@ -169,3 +169,6 @@ Sprint terminato, necessarie alcune modifiche elencate durante il meeting:
 - correggere la generazione piano con preferenze
 - correggere i test
 - revisione ulteriore versioning API e filosofia CRUD
+
+### Scrum meeting 14/12
+Meeting-review con molteplici correzioni dovute al merge comune su branch staging.
