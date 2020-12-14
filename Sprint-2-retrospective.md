@@ -1,5 +1,7 @@
 # Sprint 2 retrospective
 
+## Analisi retrospettiva sull’organizzazione dello sprint 2
+
 Si è concluso oggi il secondo sprint ed in questo documento raccogliamo le annotazioni retrospettive sull’uso della metodologia Scrum, elencando aspetti positivi e negativi per creare una critica costruttiva.
 
 Innanzitutto un fattore che dobbiamo evidenziare è il fatto che, avendo più esperienza del primo sprint, siamo riusciti a gestire gli Scrum meeting (ogni due giorni circa) con molta più efficienza rispetto al primo sprint: mentre nel primo sprint alcuni meeting si sono dilungati anche un’ora, nel secondo non hanno mai superato la mezz’ora.
