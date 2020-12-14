@@ -1,6 +1,6 @@
 # Sprint #2
 ## Goal
-Il principale goal dello sprint 2 è quello di fornire un servizio utilizzabile con le sue funzioni core. Siamo quindi andati ad implementare funzioni che consideravamo importanti per una comoda del servizio:
+Il principale goal dello sprint 2 è quello di fornire un servizio utilizzabile con le sue funzioni core. Siamo quindi andati ad implementare funzioni che consideravamo importanti per una più completa esperienza di servizio:
 
 * sistema di preferenze;
 * sistema di generazione piano avanzata;
@@ -10,11 +10,11 @@ Il principale goal dello sprint 2 è quello di fornire un servizio utilizzabile 
 ## Sprint planning
 I criteri con cui abbiamo definito le user stories da implementare in questo sprint sono i seguenti:
 
-* importanta definita nel produt backlog;
-* rilevanza al fine di poter consegnare un prodotto con una maggiore comodita' d'uso.
+* importanza definita nel produt backlog;
+* rilevanza al fine di poter consegnare un prodotto esteticamente interessante e con funzionalità complete.
 
 ## Report Scrum meeting
-Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting) dove sono presenti i punti salienti che sono stati discussi in alcuni degli Scrum meeting; questo elence serve per dare un'idea schematica di quali problemi abbiamo affrontato.
+Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting) dove sono presenti i punti salienti che sono stati discussi in alcuni degli Scrum meeting; questo elenco serve per dare un'idea schematica di quali problemi abbiamo rilevato come li abbiamo affrontati.
 
 ## Sprint 2 retrospective
-Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Sprint-2-retrospective) dove si puo' trovare un'accurata analisi retrospettiva del lavoro svolto durante il primo sprint
+Rimandiamo alla [pagina](https://github.com/fedeizzo/EPOC/wiki/Sprint-2-retrospective) dove si puo' trovare un'accurata analisi retrospettiva del lavoro svolto durante il primo sprint.
