@@ -26,7 +26,7 @@ Siamo il gruppo 14
 * [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
 * [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/1oL94zHXyL02ncLzP9ehLqRteg2uCvthbsyRoXMvty8Q/edit?usp=sharing)
 * [Documentazione Apiary](https://epoc1.docs.apiary.io/)
-* [Tests cases](https://docs.google.com/spreadsheets/d/1FQWMpqcNGAcm9ep1VZEXR-e0N898soa5QNY0sb0tNlE/edit?usp=sharing)
+* [Tests cases](https://docs.google.com/spreadsheets/d/1D5KkSzjUaaSTADTBIfFyh7i4kbbZ1TDCFjlEHX2ksGM/edit?usp=sharing)
 
 ### Definizione di done
 * la componente sviluppata racchiude tutte le funzionalità richieste dalla descrizione del task;
