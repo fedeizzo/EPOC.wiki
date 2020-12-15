@@ -37,9 +37,10 @@ In seguito ad una revisione delle convenzioni CRUD, abbiamo deciso di effettuare
 
 Durante la revisione dell’API abbiamo deciso di assegnare il metodo DELETE ad alcuni endpoint nonostante questo non fosse completamente aderente alla filosofia REST.
 Stando alle specifiche, infatti, una DELETE dovrebbe andare a rimuovere una risorsa presente all’URI indicato nella richiesta, cosa non applicabile ai nostri endpoint preference/positive, preference/negative e /favorites.
-Le alternative che abbiamo considerato per questi sono state
-una DELETE con body, che va a cancellare una risorsa disponibile su un altro URI
-una POST che a livello pratico andava ad eliminare la risorsa
+Le alternative che abbiamo considerato per questi sono state:
+* una DELETE con body, che va a cancellare una risorsa disponibile su un altro URI;
+* una POST che a livello pratico va ad eliminare la risorsa.
+
 Tra le due abbiamo preferito mantenere la prima per rendere il sistema meno complicato da gestire e per evitare di introdurre del codice che avrebbe portato ridondanza.
 
 ### Il feedback degli utenti
