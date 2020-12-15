@@ -26,7 +26,7 @@ Siamo il gruppo 14
 * [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1HDanROJz9rHi4KQgPz5cx7Uv1BlyVa8SzyS0r-Yq4jg/edit?usp=sharing)
 * [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/1oL94zHXyL02ncLzP9ehLqRteg2uCvthbsyRoXMvty8Q/edit?usp=sharing)
 * [Documentazione Apiary](https://epoc1.docs.apiary.io/)
-* [Tests cases](https://docs.google.com/spreadsheets/d/1D5KkSzjUaaSTADTBIfFyh7i4kbbZ1TDCFjlEHX2ksGM/edit?usp=sharing)
+* [Test cases](https://docs.google.com/spreadsheets/d/1D5KkSzjUaaSTADTBIfFyh7i4kbbZ1TDCFjlEHX2ksGM/edit?usp=sharing)
 
 ### Definizione di done
 * la componente sviluppata racchiude tutte le funzionalità richieste dalla descrizione del task;
@@ -40,12 +40,12 @@ Per testare il progetto in locale si prega di seguire le istruzioni riportate ne
 Le istruzioni nel README permettono di creare tutta l'infrastruttura del progetto  funzionante ma non popolano in nessun modo il database.
 
 ### Struttura wiki
-* [architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
-* [branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
-* [dev-ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
-* [report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
-* [stack tecnlogico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
-* [panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-1)
-* [sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
-* [panoramica sprint #2](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-2)
-* [sprint #2 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-2-retrospective)
+* [Architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
+* [Branching](https://github.com/fedeizzo/EPOC/wiki/Branching)
+* [Dev-Ops](https://github.com/fedeizzo/EPOC/wiki/Dev-Ops)
+* [Report Scrum meeting](https://github.com/fedeizzo/EPOC/wiki/Report-scrum-meeting)
+* [Stack tecnologico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico)
+* [Panoramica sprint #1](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-1)
+* [Sprint #1 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-1-retrospective)
+* [Panoramica sprint #2](https://github.com/fedeizzo/EPOC/wiki/Panoramica-sprint-2)
+* [Sprint #2 retrospective](https://github.com/fedeizzo/EPOC/wiki/Sprint-2-retrospective)
