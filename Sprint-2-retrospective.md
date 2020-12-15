@@ -23,7 +23,7 @@ Riportiamo ora alcune note sul calcolo della velocity:
 
 Nel grafico sotto riportato vengono confrontati, per entrambi gli sprint, due valori:
 - _expected average velocity_: numero di ore giornaliere medie che come team ci siamo impegnati a dedicare al massimo (ottenuto considerando il focus factor);
-- _real average velocity_: numero di ore giornaliere medie che abbiamo effettivamente dedicato.
+- _real average velocity_: numero di ore giornaliere medie di progresso effettivo.
 
 Una piccola nota: nel primo sprint è possibile notare una grossa divergenza fra expected e real average velocity. Questo dato interessante può essere giustificato col fatto che all'inizio del progetto abbiamo dovuto affrontare una curva di apprendimento non indifferente per poter essere in grado di maneggiare con dimestichezza lo [stack tecnologico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico).
 
