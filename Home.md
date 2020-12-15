@@ -29,15 +29,15 @@ Siamo il gruppo 14
 * [Test cases](https://docs.google.com/spreadsheets/d/1D5KkSzjUaaSTADTBIfFyh7i4kbbZ1TDCFjlEHX2ksGM/edit?usp=sharing)
 
 ### Definizione di done
-* la componente sviluppata racchiude tutte le funzionalità richieste dalla descrizione del task;
-* superamento di tutti gli unit test implementati (sia in locale che su Travis);
-* revisione da parte di un altro componente del gruppo;
-* superamento con successo degli integration test con le altre componenti del progetto.
+* la componente sviluppata comprende tutte le funzionalità richieste dalla descrizione del task;
+* la componente sviluppata supera tutti gli unit test implementati (sia in locale che su Travis);
+* la componente sviluppata è stata sottoposta ad una revisione da parte di un altro componente del gruppo;
+* la componente sviluppata supera con successo degli integration test con le altre componenti del progetto.
 
 ### How to demo
 Per testare il progetto in locale si prega di seguire le istruzioni riportate nel README della repo.
 
-Le istruzioni nel README permettono di creare tutta l'infrastruttura del progetto  funzionante ma non popolano in nessun modo il database.
+Nota: le istruzioni nel README permettono di creare tutta l'infrastruttura del progetto funzionante ma non popolano il database.
 
 ### Struttura wiki
 * [Architettura](https://github.com/fedeizzo/EPOC/wiki/Architettura)
