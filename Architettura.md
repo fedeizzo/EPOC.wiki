@@ -11,7 +11,7 @@ Abbiamo deciso di strutturare il progetto con l'impiego di diverse tecnologie. U
 - **frontend**  
   Contiene il codice typescript che consiste nel sorgente per la generazione del javascript usato dal frontend dell'applicazione.
 - **public**
-  Contiene l'html e il javascript per il frontend. Il javascript è il riultato della transpilazione del typescript contenuto in /frontend
+  Contiene l'html e il javascript per il frontend. Il javascript è il risultato della transpilazione del typescript contenuto in /frontend
 - **src**
   Contiene il sorgente per tutta la logica del backend.
   - **app**
