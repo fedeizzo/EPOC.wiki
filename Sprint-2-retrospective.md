@@ -45,6 +45,6 @@ Tra le due abbiamo preferito mantenere la prima per rendere il sistema meno comp
 
 ### Il feedback degli utenti
 
-Dopo aver concluso la prima iterazione abbiamo richiesto un parere riguardo il lavoro svolto a persone esterne al team, cercando di avere un feedback il quanto più simile possibile a quello che avremmo ottenuto da degli ipotetici stakeholders, secondo la filosofia del design thinking. Questa manovra si è rivelata molto utile per ottenere dei consigli sulla grafica e sull’usabilità del prodotto, che sono sicuramente migliorate rispetto al primo sprint.
+Dopo aver concluso la prima iterazione abbiamo richiesto un parere riguardo il lavoro svolto a persone esterne al team, cercando di avere un feedback il quanto più simile possibile a quello che avremmo ottenuto da degli ipotetici stakeholders, secondo la filosofia del Design Thinking. Questa manovra si è rivelata molto utile per ottenere dei consigli sulla grafica e sull’usabilità del prodotto, che sono sicuramente migliorate rispetto al primo sprint.
 
 Avendo ricevuto numerosi feedback in questo senso abbiamo deciso di creare dei task dedicati completamente al refactoring grafico delle vecchie pagine ed abbiamo optato per l’adozione del framework grafico Bootstrap per mettere il nostro prodotto a livello con lo standard attuale.
