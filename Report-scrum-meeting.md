@@ -103,7 +103,7 @@ Discussione generale:
 ## Sprint 2
 ### Scrum Meeting 30/11
 
-- Abbiamo discusso su come inetegrare un nuovo framework grafico alternativo a quello scelto durante lo sprint #1. Questa scelta é stata motivata dalla necessità di uniformare il livello grafico agli standard moderni
+- Abbiamo discusso su come integrare un nuovo framework grafico alternativo a quello scelto durante lo sprint #1. Questa scelta è stata motivata dalla necessità di uniformare il livello grafico agli standard moderni
 - Discussione assegnamento task
 
 ### Scrum Meeting 02/12
@@ -111,7 +111,7 @@ Discussione generale:
 
 Federico:
 
-- Come gestire il caso in cui vi siano troppe poche ricette per soddisfare le preferenze?
+- Come gestire il caso in cui vi siano troppe poche ricette per soddisfare le preferenze durante la creazione di un piano?
 
 Francesco:
 
@@ -120,19 +120,19 @@ Francesco:
 ### Scrum Meeting 03/12
 
 - Riepilogo task giornata precedente
-- Eventuale assegnamento task per la giornata
+- Assegnamento task per la giornata
 
 ### Scrum Meeting 04/12
 
 - Riepilogo task giornata precedente
-- Eventuale assegnamento task per la giornata
+- Assegnamento task per la giornata
 
 ### Scrum Meeting 08/12
 
 Francesco:
 
-- Bisogna tradurre le labels in Italiano
-- Serve un interfacica per *Generate Plan*
+- Bisogna tradurre le labels in italiano
+- Serve un'interfacica per *Generate Plan*
 - Merge impellente su staging per includere tutte le modifiche grafiche
 
 Federico:
@@ -159,13 +159,13 @@ Samuele:
 Sprint terminato, necessarie alcune modifiche elencate durante il meeting:
 
 - sistemare grafica piani preferiti (uniformandola allo stile del resto del sito)
-- mettere navbar su favorites plans
-- mettere navbar su preferences
-- mettere navbar su generate
+- aggiungere navbar su favorites plans
+- aggiungere navbar su preferences
+- aggiungere navbar su generate
 - centrare il generatore e togliere la scrollbar dal centro
 - allungare la pagina visualizza ricetta
 - aggiungere valori nutrizionali nella UI
-- correggere unita' di misura non presenti
+- correggere unità di misura non presenti
 - correggere la generazione piano con preferenze
 - correggere i test
 - revisione ulteriore versioning API e filosofia CRUD
