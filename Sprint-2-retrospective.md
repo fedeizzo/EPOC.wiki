@@ -2,7 +2,7 @@
 
 ## Analisi retrospettiva sull’organizzazione dello sprint 2
 
-Si è concluso oggi, 15 dicembre 2020, il secondo sprint ed in questo documento raccogliamo le annotazioni retrospettive sull’uso della metodologia Scrum, elencando aspetti positivi e negativi per creare una critica costruttiva.
+Si è concluso oggi, 15 dicembre 2020, il secondo sprint ed in questo documento raccogliamo le annotazioni retrospettive sull’uso della metodologia Scrum, elencando aspetti positivi e negativi per ricavare una critica costruttiva.
 
 Innanzitutto un fattore che dobbiamo evidenziare è il fatto che, avendo più esperienza del primo sprint, siamo riusciti a gestire gli Scrum meeting (ogni due giorni circa) con molta più efficienza rispetto al primo sprint: mentre nel primo sprint alcuni meeting si sono dilungati anche per un’ora, nel secondo non hanno mai superato la mezz’ora.
 
@@ -15,7 +15,7 @@ Un fattore che il gruppo in generale ha apprezzato molto in questo sprint, che n
 Un altro aspetto da segnalare nello sviluppo di questo sprint è il fatto che siamo riusciti ad ottenere una stima molto più accurata del carico di lavoro necessario per il completamento dei task delle user stories.
 
 Nel passaggio dal primo sprint al secondo, abbiamo potuto notare dei miglioramenti in termini di velocity.
-Alcune note sul calcolo della velocity:
+Riportiamo ora alcune note sul calcolo della velocity:
 * sia per il primo sprint che nel secondo abbiamo previsto di lavorare in media un'ora e mezza al giorno per ciascun componente del gruppo;
 * mentre nel primo sprint abbiamo considerato come focus factor 75%, nel secondo ci siamo spinti ad un 80%;
 * nel primo sprint non siamo riusciti a completare tutte le user stories che avevamo inserito nello sprint backlog. Questo implica che la velocity effettiva (56 ore) è stata inferiore alla velocity stimata (62 ore);
@@ -25,7 +25,7 @@ Nel grafico sotto riportato vengono confrontati, per entrambi gli sprint, due va
 - _expected average velocity_: numero di ore giornaliere medie che come team ci siamo impegnati a dedicare al massimo (ottenuto considerando il focus factor);
 - _real average velocity_: numero di ore giornaliere medie che abbiamo effettivamente dedicato.
 
-Una piccola nota: nel primo sprint è possibile notare una grossa divergenza fra expected e real average velocity. Questo dato interessante può essere giustificato col fatto che all'inizio del progetto abbiamo dovuto affrontare una curva di apprendimento non indifferente per poter essere in grado di maneggiare con più dimestichezza lo [stack tecnologico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico).
+Una piccola nota: nel primo sprint è possibile notare una grossa divergenza fra expected e real average velocity. Questo dato interessante può essere giustificato col fatto che all'inizio del progetto abbiamo dovuto affrontare una curva di apprendimento non indifferente per poter essere in grado di maneggiare con dimestichezza lo [stack tecnologico](https://github.com/fedeizzo/EPOC/wiki/Stack-tecnologico).
 
 <p align="center">
   <img width="750" src="https://i.imgur.com/jcQVk6Z.png">
