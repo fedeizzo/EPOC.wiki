@@ -2,9 +2,9 @@
 ## Goal
 Il principale goal dello sprint 2 è quello di fornire un servizio utilizzabile con le sue funzioni core. Siamo quindi andati ad implementare funzioni che consideravamo importanti per una più completa esperienza di servizio:
 
-* sistema di preferenze;
+* sistema di preferenze di ricette, ingredienti ed etichette;
 * sistema di generazione piano avanzata;
-* sistema di preferiti;
+* sistema di preferiti per i piani;
 * restyling grafico.
 
 ## Sprint planning
